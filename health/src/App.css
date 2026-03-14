@@ -1,0 +1,19 @@
+.container{
+    border: 1px solid black;
+    padding: 10px;
+    margin: 15px;
+    border-radius: 5px;
+    width: 50%;
+    min-width: 50%;
+}
+
+.btn{
+    float: right;
+}
+
+.inp{
+    padding: 10px;
+    margin: 0 0 10px;
+    width: 100%;
+    height: 40px
+}
